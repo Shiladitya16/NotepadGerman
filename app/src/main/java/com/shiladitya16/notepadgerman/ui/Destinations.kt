@@ -1,10 +1,10 @@
 package com.shiladitya16.notepadgerman.ui
 
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Book
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Menu
-import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.ui.graphics.vector.ImageVector
 
 sealed class Destination(val route: String, val label: String, val icon: ImageVector) {
@@ -12,6 +12,8 @@ sealed class Destination(val route: String, val label: String, val icon: ImageVe
     object Vocab : Destination("vocab", "Vocab", Icons.Filled.Menu)
     object Phrase : Destination("phrase", "Phrase", Icons.Filled.Edit)
 //    object Game : Destination("game", "Game", Icons.Filled.PlayArrow)
+
+    object Course : Destination("course", "Course", Icons.Filled.Book)
 }
 
 val bottomDestinations = listOf(
@@ -19,4 +21,5 @@ val bottomDestinations = listOf(
     Destination.Vocab,
     Destination.Phrase,
 //    Destination.Game,
+    Destination.Course
 )
