@@ -1,0 +1,32 @@
+{
+  "title": "Vocabulary List",
+  "list": [
+    {
+      "id": "1",
+      "word": "Der/Die/Das",
+      "level": "A1",
+      "Frequency": "5",
+      "Type": "Article",
+      "Pronunciation": "DER/DEE/DAS",
+      "Meaning": "The"
+    },
+    {
+      "id": "2",
+      "word": "Der/Die/Das",
+      "level": "A1",
+      "Frequency": "5",
+      "Type": "Pronoun",
+      "Pronunciation": "DER/DEE/DAS",
+      "Meaning": "Who/Which/This/That"
+    },
+    {
+      "id": "3",
+      "word": "Und",
+      "level": "A1",
+      "Frequency": "5",
+      "Type": "Conjunction",
+      "Pronunciation": "Unt",
+      "Meaning": "And"
+    }
+  ]
+}
