@@ -10,12 +10,15 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.CenterAlignedTopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import com.shiladitya16.notepadgerman.data.VocabRepository
 import com.shiladitya16.notepadgerman.ui.screens.HomeScreen
 import com.shiladitya16.notepadgerman.ui.screens.VocabularyScreen
 import com.shiladitya16.notepadgerman.ui.screens.PhraseScreen
@@ -27,6 +30,9 @@ fun NotepadGerman(){
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = backStackEntry?.destination?.route
     val currentTitle = bottomDestinations.find { it.route == currentRoute }?.label ?: ""
+
+    val context = LocalContext.current
+    val vocabRepository = remember { VocabRepository(context) }
 
 
     Scaffold(
@@ -60,7 +66,8 @@ fun NotepadGerman(){
             modifier = Modifier.padding(innerPadding)
         ) {
             composable(Destination.Home.route) {HomeScreen()}
-            composable(Destination.Vocab.route) {VocabularyScreen()}
+//            composable(Destination.Vocab.route) {VocabularyScreen(repository = vocabRepository,onWordClick = { id -> navController.navigate(vocabDetailRoute(id))})}
+            composable(Destination.Vocab.route) { VocabularyScreen(repository = vocabRepository) }
             composable(Destination.Phrase.route) {PhraseScreen()}
         }
 

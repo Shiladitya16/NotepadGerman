@@ -2,31 +2,42 @@
   "title": "Vocabulary List",
   "list": [
     {
-      "id": "1",
+      "id": 1,
       "word": "Der/Die/Das",
       "level": "A1",
-      "Frequency": "5",
-      "Type": "Article",
-      "Pronunciation": "DER/DEE/DAS",
-      "Meaning": "The"
+      "frequency": "5",
+      "type": "Article",
+      "pronunciation": "DER/DEE/DAS",
+      "meaning": "The"
     },
     {
-      "id": "2",
+      "id": 2,
       "word": "Der/Die/Das",
       "level": "A1",
-      "Frequency": "5",
-      "Type": "Pronoun",
-      "Pronunciation": "DER/DEE/DAS",
-      "Meaning": "Who/Which/This/That"
+      "frequency": "5",
+      "type": "Pronoun",
+      "pronunciation": "DER/DEE/DAS",
+      "meaning": "Who/Which/This/That"
     },
     {
-      "id": "3",
+      "id": 3,
       "word": "Und",
       "level": "A1",
-      "Frequency": "5",
-      "Type": "Conjunction",
-      "Pronunciation": "Unt",
-      "Meaning": "And"
+      "frequency": "5",
+      "type": "Conjunction",
+      "pronunciation": "Unt",
+      "meaning": "And"
+    },
+    {
+      "id": 4,
+      "word": "Uhr",
+      "level": "A1",
+      "frequency": "5",
+      "type": "Noun",
+      "pronunciation": "UHR",
+      "meaning": "Hour/Clock/o'Clock",
+      "article": "die",
+      "plural": "Uhren"
     }
   ]
 }
