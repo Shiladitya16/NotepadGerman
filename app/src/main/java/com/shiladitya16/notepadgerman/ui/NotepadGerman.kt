@@ -19,6 +19,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.shiladitya16.notepadgerman.data.VocabRepository
+import com.shiladitya16.notepadgerman.ui.screens.CourseScreen
 import com.shiladitya16.notepadgerman.ui.screens.HomeScreen
 import com.shiladitya16.notepadgerman.ui.screens.VocabularyScreen
 import com.shiladitya16.notepadgerman.ui.screens.PhraseScreen
@@ -69,6 +70,7 @@ fun NotepadGerman(){
 //            composable(Destination.Vocab.route) {VocabularyScreen(repository = vocabRepository,onWordClick = { id -> navController.navigate(vocabDetailRoute(id))})}
             composable(Destination.Vocab.route) { VocabularyScreen(repository = vocabRepository) }
             composable(Destination.Phrase.route) {PhraseScreen()}
+            composable(Destination.Course.route) { CourseScreen()}
         }
 
     }
