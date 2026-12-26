@@ -25,16 +25,52 @@
       "level": "A1",
       "frequency": "5",
       "type": "Conjunction",
-      "pronunciation": "Unt",
+      "pronunciation": "(Unt)",
       "meaning": "And"
     },
     {
       "id": 4,
+      "word": "Ein / Eine",
+      "level": "A1",
+      "frequency": "5",
+      "type": "Article",
+      "pronunciation": "(Ain)",
+      "meaning": "A / AN"
+    },
+    {
+      "id": 5,
+      "word": "Sein",
+      "level": "A1",
+      "frequency": "5",
+      "type": "Pronoun",
+      "pronunciation": "(ZAIN)",
+      "meaning": "His/Her/Their/One's"
+    },
+    {
+      "id": 6,
+      "word": "Sein",
+      "level": "A1",
+      "frequency": "5",
+      "type": "Verb",
+      "pronunciation": "(ZAIN)",
+      "meaning": "To Be"
+    },
+    {
+      "id": 7,
+      "word": "In",
+      "level": "A1",
+      "frequency": "5",
+      "type": "Preposition",
+      "pronunciation": "(In)",
+      "meaning": "In/On/At"
+    },
+    {
+      "id": 50,
       "word": "Uhr",
       "level": "A1",
       "frequency": "5",
       "type": "Noun",
-      "pronunciation": "UHR",
+      "pronunciation": "(UHR)",
       "meaning": "Hour/Clock/o'Clock",
       "article": "die",
       "plural": "Uhren"
