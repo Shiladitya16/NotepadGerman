@@ -1,0 +1,23 @@
+{
+  "title": "Learn German A1",
+  "notes": [
+    {
+      "id": "lga1l1",
+      "title": "Lektion 1 - Begrüßungen - Greetings",
+      "contents": [
+        "Hallo (Haalo) - Hello",
+        "Guten Tag (Gooten Tag) - Good Day",
+        "Guten Morgen(Gooten Morgen) - Good Morning"
+      ]
+    },
+    {
+      "id": "lga1l2",
+      "title": "Lektion 2 - Haufige Redemittel - Common Phrases",
+      "contents": [
+        "Danke (Danke) - Thanks",
+        "Danke Schon (Danke Shon) - Thank You",
+        "Vielen Dank(Fielen Dank) - Thank You very much"
+      ]
+    }
+  ]
+}
