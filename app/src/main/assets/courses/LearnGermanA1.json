@@ -7,7 +7,19 @@
       "contents": [
         "Hallo (Haalo) - Hello",
         "Guten Tag (Gooten Tag) - Good Day",
-        "Guten Morgen(Gooten Morgen) - Good Morning"
+        "Guten morgen (Gooten Morgen) - Good Morning",
+        "Guten Abend (Gooten Abend) - Good Evening",
+        "Gute Nacht (Gooten Nakt) - Good Night",
+        "Grüß Gott (Groos Gott) - Hello",
+        "Grüß Sie (Groos Zee) - Hello (formal)",
+        "Grüß dich (Groos) - Hello (informal)",
+        "Servus - Hello",
+        "Tschüs (Chuss) - Bye (Germany)",
+        "Ciao - Bye (All over EU)",
+        "Auf Wiedersehen - See you again",
+        "Auf Wiederhören - Bye",
+        "Bis Bald (Bis Baald) - See you soon",
+        "Bis später (Bis Spayter) - See you later"
       ]
     },
     {
@@ -16,7 +28,259 @@
       "contents": [
         "Danke (Danke) - Thanks",
         "Danke Schon (Danke Shon) - Thank You",
-        "Vielen Dank(Fielen Dank) - Thank You very much"
+        "Vielen Dank(Fielen Dank) - Thank You very much",
+        "Bitte / Bitte Schön - You're welcome",
+        "Bitte - Please",
+        "Entschuldigen (Ent shool de gung) - Excuse me",
+        "Entschuldigen Sie Bitte - Excuse me please (Formal)",
+        "Entschuldigen Bitte - Excuse me please (informal)",
+        "Es tut mir leid (Es toot me lied) - I am sorry",
+        "Wie bitte? (Vee Bitte) - I beg your pardon",
+        "Noch einmal bitte (Noch einmal bitte) - Once again please",
+        "Bitte Wiederhören Sie - Please repeat",
+        "Sprechen Sie Deutsch / English - Do you speak English",
+        "Ich spreche kein Deutsch - I don't speak German",
+        "Ich speche etwas Deutsch - I speak little german",
+        "Ich verstehe nicht - I don't understand",
+        "Ich weiß nicht - I don't know",
+        "Keine Anung - No idea",
+        "Keine Problem - No problem",
+        "Einen Moment Bitte - One moment please",
+        "Ja / Nein - Yes / No",
+        "Vielleicht (Fe-Lai-Sht) - Maybe"
+      ]
+    },
+    {
+      "id": "lga1l3",
+      "title": "Lektion 3 - Nummer - Numbers",
+      "contents": [
+        "Null (Nool) - 0",
+        "Eins (Eins) - 1",
+        "Zwei (Tsvai) - 2",
+        "Drei (Drai) - 3",
+        "Vier (Feer) - 4",
+        "Fünf (Fuenf) - 5",
+        "Sechs (Zeks) - 6",
+        "Sieben (Zeeben) - 7",
+        "Acht (Akht) - 8",
+        "Neun (Noin) - 9",
+        "Zehn (Tsehn) - 10",
+        "Elf (Elf) - 11",
+        "Zwölf (Tsvölf) - 12",
+        "Dreizehn (Drai-tsehn) - 13",
+        "Vierzehn (Feer-tsehn) - 14",
+        "Fünfzehn (Fuenf-tsehn) - 15",
+        "Sechzehn (Zekh-tsehn) - 16",
+        "Siebzehn (Zeep-tsehn) - 17",
+        "Achtzehn (Akht-tsehn) - 18",
+        "Neunzehn (Noin-tsehn) - 19",
+        "Zwanzig (Tsvantsikh) - 20",
+        "Zahl (Saal) - Number",
+        "Zahlen (Saalen) - Numbers"
+      ]
+    },
+    {
+      "id": "lga1l4",
+      "title": "Lektion 4 - Nummer - Numbers Part 2",
+      "contents": [
+        "Einundzwanzig (Ayn-oont-tswantsikh) - 21",
+        "Zweiundzwanzig (Tsvai-oont-tswantsikh) - 22",
+        "Dreiundzwanzig (Drai-oont-tswantsikh) - 23",
+        "Vierundzwanzig (Feer-oont-tswantsikh) - 24",
+        "Fünfundzwanzig (Fuenf-oont-tswantsikh) - 25",
+        "Sechsundzwanzig (Zeks-oont-tswantsikh) - 26",
+        "Siebenundzwanzig (Zeeben-oont-tswantsikh) - 27",
+        "Achtundzwanzig (Akht-oont-tswantsikh) - 28",
+        "Neunundzwanzig (Noin-oont-tswantsikh) - 29",
+        "Dreißig (Draisikh) - 30",
+        "Einunddreißig (Ayn-oont-draisikh) - 31",
+        "Vierzig (Feertsikh) - 40",
+        "Fünfzig (Fuenftsikh) - 50",
+        "Sechzig (Zekhtsikh) - 60",
+        "Siebzig (Zeebtsikh) - 70",
+        "Achtzig (Akhtsikh) - 80",
+        "Neunzig (Noyntsikh) - 90",
+        "Hundert (Hoondart) - 100",
+        "Wie alt sind sie? - How old are you?",
+        "Wie alt bist du? - How old are you?"
+      ]
+    },
+    {
+      "id": "lga1l5",
+      "title": "Lektion 5 - Das Alphabet",
+      "contents": [
+        "Aa (Ah) - Apfel",
+        "Bb (Bay) - Ball",
+        "Cc (Tsay) - Couch",
+        "Dd (Day) - Dach",
+        "Ee (Ay) - Elefant",
+        "Ff (Eff) - Fisch",
+        "Gg (Gay) - Garten",
+        "Hh (Hah) - Haus",
+        "Ii (Ee) - Igel",
+        "Jj (Yot) - Jacke",
+        "Kk (Kah) - Katze",
+        "Ll (Ell) - Lampe",
+        "Mm (Em) - Mutter",
+        "Nn (En) - Nase",
+        "Oo (Oh) - Ofen",
+        "Pp (Pay) - Pferd",
+        "Qq (Koo) - Quelle",
+        "Rr (Err) - Regen",
+        "Ss (Ess) - Sonne",
+        "Tt (Tay) - Tisch",
+        "Uu (Oo) - Uhr",
+        "Vv (Fau) - Vogel",
+        "Ww (Vay) - Wasser",
+        "Xx (Iks) - Xylophon",
+        "Yy (Ypsilon) - Yoga",
+        "Zz (Tset) - Zebra",
+        "Ää (Eh) - Ärztin",
+        "Öö (Öh) - Öl",
+        "Üü (Üh) - Über",
+        "ß (Es-tset) - Straße",
+        "J is pronounced as Y",
+        "V is pronounced as F",
+        "W is pronounced as V",
+        "No word begins with ß"
+      ]
+    },
+    {
+      "id": "lga1l6",
+      "title": "Lektion 6 - Sich Vorstellen - Introducing Yourself",
+      "contents": [
+        "Ich heiße Monika - My name is Monika",
+        "Ich bin Monika - I am Monika",
+        "Mein name ist Monika - My name is Monika",
+        "Mein Familienname ist Schmidt - My family name is Schmidt",
+        "Ich komme aus Deutschland - I am from Germany",
+        "Ich wohne in Hannover - I live in Hannover",
+        "Ich spreche Deutsch und English - I speak German and English",
+        "Ich bin 23 jahre alt - I am 23 years old",
+        "Ich bin Student/Studentin - I am a student",
+        "Ich bin Schüler / Schülerin - I am a school student",
+        "Ich bin Lehrer / Lehrerin - Teacher",
+        "Ich bin Ledig - Single",
+        "Ich bin Verheiratet (Fehrairatet) - Married",
+        "Ich habe ein Kind - I have one child",
+        "Ich habe zewi Kinder - I have two children",
+        "Ich habe keine Kinder - I have no kids",
+        "Meine hobbys sind fernsehen und Musik hören - My hobbies are watching movies and listening to music"
+      ]
+    },
+    {
+      "id": "lga1l7",
+      "title": "Lektion 7 - Jemanden Kennenlernen - Getting to know someone",
+      "contents": [
+        "Sie - You (Formal)",
+        "Du - You (Informal)",
+        "Wie heißen sie? - How are you? (Formal)",
+        "Wie heißt du? - How are you? (Informal)",
+        "Wie ist ihr/dien Familienname? - What is your family name?",
+        "Woher kommen sie? - Where are you from?",
+        "Woher kommst du? - Where are you from?",
+        "Wo wohnen sie? - Where do you live?",
+        "Wo wohnst du? - Where do you live?",
+        "Wie alt sind sie? - How old are you?",
+        "Wie alt bist du? - How old are you?",
+        "Welche Sprachen sprechen sie? - How many languages do you speak?",
+        "Welche Sprachen sprichst du? - How many languages do you speak?",
+        "Was machen sie beruflich? - ",
+        "Was machst du beruflich? - ",
+        "Was sind ihre hobbys? - What are your hobbies?",
+        "Was sind deine hobbys? - What are your hobbies?",
+        "Sind sie Verheiratet? - Are you married?",
+        "Bist du Verheiratet? - Are you married?",
+        "Haben sie kinder? - Do you have kids?"
+      ]
+    },
+    {
+      "id": "lga1l8",
+      "title": "Lektion 8 - Wie geht's - How are you?",
+      "contents": [
+
+      ]
+    },
+    {
+      "id": "lga1l9",
+      "title": "Lektion 9 - Satzstuktur - Sentence Structure",
+      "contents": [
+
+      ]
+    },
+    {
+      "id": "lga1l10",
+      "title": "Lektion 10 - Satzstuktur - Sentence Structure Part 2",
+      "contents": [
+
+      ]
+    },
+    {
+      "id": "lga1l11",
+      "title": "Lektion 11 - Personalpronomen - Personal Pronoun",
+      "contents": [
+
+      ]
+    },
+    {
+      "id": "lga1l12",
+      "title": "Lektion 12 - Verbkonjugation - Verb Conjugation",
+      "contents": [
+
+      ]
+    },
+    {
+      "id": "lga1l13",
+      "title": "Lektion 13 - What is a verb?",
+      "contents": [
+
+      ]
+    },
+    {
+      "id": "lga1l14",
+      "title": "Lektion 14 - Regelmäßige verben",
+      "contents": [
+
+      ]
+    },
+    {
+      "id": "lga1l15",
+      "title": "Lektion 15 - Unregelmäßige verben",
+      "contents": [
+
+      ]
+    },
+    {
+      "id": "lga1l16",
+      "title": "Lektion 16 - Numbers above 100",
+      "contents": [
+        "Hundert (Hoondert) - 100",
+        "Zweihundert (Tsvai-hoondert) - 200",
+        "Dreihundert (Drai-hoondert) - 300",
+        "Vierhundert (Feer-hoondert) - 400",
+        "Fünfhundert (Fuenf-hoondert) - 500",
+        "Sechshundert (Zeks-hoondert) - 600",
+        "Siebenhundert (Zeeben-hoondert) - 700",
+        "Achthundert (Akht-hoondert) - 800",
+        "Neunhundert (Noin-hoondert) - 900",
+        "Tausend (Tow-zent) - 1000",
+        "Zweitausend (Tsvai-tow-zent) - 2000",
+        "Zehntausend (Tsehn-tow-zent) - 10000",
+        "Hunderttausend (Hoondert-tow-zent) - 100000",
+        "Eine Million (Eye-nuh Mee-lee-ohn) - 1000000",
+        "Hundert Millionen (Hoondert Mee-lee-ohn-en) - 100000000",
+        "Eine Milliarde (Eye-nuh Mee-lee-ar-duh) - 1000000000",
+        "Einhunderteins (Ayn-hoondert- ayns) - 101",
+        "Einhundertzehn (Ayn-hoondert-tsehn) - 110",
+        "Einhundertelf (Ayn-hoondert-elf) - 111",
+        "Einhunderteinundzwanzig (Ayn-hoondert-ayn-oont-tsvantsikh) - 121",
+        "Sechshundertvierunddreißig (Zeks-hoondert-feer-oont-draisikh) - 634",
+        "Neunhunderteinundachtzig (Noin-hoondert-ayn-oont-akhtsikh) - 981",
+        "Elfhunderteins (Elf-hoondert- ayns) - 1101",
+        "Elfhundertelf (Elf-hoondert-elf) - 1111",
+        "Zweitausendvierhundertachtundfünfzig (Tsvai-tow-zent-feer-hoondert-akht-oont-fuenftsikh) - 2458",
+        "Dreitausendneunhundertfünfundvierzig (Drai-tow-zent-noin-hoondert-fuenf-oont-feer-tsikh) - 3945",
+        "Dreizehntausendzweihundertsechsunddreißig (Drai-tsehn-tow-zent-tsvai-hoondert-zeks-oont-draisikh) - 13236"
       ]
     }
   ]
